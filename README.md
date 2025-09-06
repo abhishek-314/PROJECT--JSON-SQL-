@@ -13,8 +13,8 @@ This project demonstrates how to efficiently transform JSON data into a structur
 ## Database Setup
 1. **Create Database**:
    ```sql
-   CREATE DATABASE MINI_PROJECT;
-   USE MINI_PROJECT;
+   CREATE DATABASE JSON_TO_SQL;
+   USE JSON_TO_SQL;
    ```
 
 2. **Create Main Table**:
